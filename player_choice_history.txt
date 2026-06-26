@@ -1,4 +1,0 @@
-Player's choice was: rock
-Player's choice was: scissors
-Player's choice was: rock
-Player's choice was: paper
